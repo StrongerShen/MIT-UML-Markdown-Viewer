@@ -31,7 +31,7 @@ MIT UML Markdown Viewer アプリケーションは、ユーザーのプライ�
 
 ## 連絡/コントローラー情報
 
-- **コントローラー**：MobileIT Technology Co., Ltd.
+- **コントローラー**：MIT 台灣智造 AI 代工，Made In Taiwan + Make Innovation Tech.
 - **ウェブサイト**：https://mit.com.tw/
 
 このプライバシーポリシーに関するご質問やご懸念がございましたら、https://mit.com.tw/ よりお問い合わせください。
