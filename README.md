@@ -1,6 +1,6 @@
 # MIT UML Markdown Viewer
 
-> **MIT: 台灣智造 AI代工**
+> **MIT 台灣智造 AI 代工，Made In Taiwan + Make Innovation Tech.**
 
 跨平台 Markdown 與即時 UML（Mermaid + PlantUML）編輯預覽器。  
 立即使用 Web 版：**https://mit.com.tw/umlview/** ｜ 前往下載：[Releases v0.2.5](https://github.com/StrongerShen/MIT-UML-Markdown-Viewer/releases/tag/v0.2.5)
@@ -59,4 +59,4 @@ a3ee1e5fd06bafdbe1a3b82609a9c8845000e6af3b9b7d330838ac68f8b499e3  uml-view_0.2.5
 - **公開授權**：[MIT License](LICENSE)
 - **第三方開源聲明**：[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)
 - **隱私權聲明**：[繁體中文](docs/privacy.zh-Hant.md) ｜ [English](docs/privacy.en.md) ｜ [日本語](docs/privacy.ja.md)
-- **製作單位**：[MIT ． MobileIT Technology Co., Ltd.](https://mit.com.tw/)（Changhua, Taiwan · Since 1997）
+- **製作單位**：[MIT 台灣智造 AI 代工，Made In Taiwan + Make Innovation Tech.](https://mit.com.tw/)（Changhua, Taiwan · Since 1997）
