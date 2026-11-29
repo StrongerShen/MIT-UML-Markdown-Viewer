@@ -3,38 +3,39 @@
 > **MIT: 台灣智造 AI代工**
 
 跨平台 Markdown 與即時 UML（Mermaid + PlantUML）編輯預覽器。  
-立即使用 Web 版：**https://mit.com.tw/umlview/** ｜ 前往下載：[Releases v0.2.0](https://github.com/StrongerShen/MIT-UML-Markdown-Viewer/releases/tag/v0.2.0)
+立即使用 Web 版：**https://mit.com.tw/umlview/** ｜ 前往下載：[Releases v0.2.5](https://github.com/StrongerShen/MIT-UML-Markdown-Viewer/releases/tag/v0.2.5)
 
 隱私權聲明：[繁體中文](docs/privacy.zh-Hant.md) ｜ [English](docs/privacy.en.md) ｜ [日本語](docs/privacy.ja.md) ｜ 授權條款：[MIT LICENSE](LICENSE)
 
 ---
 
-## v0.2.0 各平台下載與系統提醒
+## v0.2.5 各平台下載與系統提醒
 
 > **註**：本公開倉庫僅提供使用說明、授權、隱私權聲明與各平台安裝檔，不含應用程式原始碼；GitHub Release 自動產生的 `Source code (zip/tar.gz)` 僅包含本文件倉庫內容。
 
 | 平台 | 檔案名稱 | 適用對象與系統提醒 | 驗證方式 |
 | --- | --- | --- | --- |
-| **macOS** (Apple Silicon) | `uml-view_0.2.0_macos_aarch64.dmg` | **Developer ID 已簽章並通過 Apple 公證（Notarized）**，下載後可直接開啟拖入 `Applications`。 | 比對下方 SHA-256 |
-| **Windows 11/10** (x64) | `uml-view_0.2.0_windows_x64_zh-TW.msi`<br>`uml-view_0.2.0_windows_x64_en-US.msi`<br>`uml-view_0.2.0_windows_x64_ja-JP.msi` | **未簽章** — 瀏覽器下載執行時會顯示 SmartScreen「未知的發行者」，請點「**其他資訊 → 仍要執行**」。 | 比對下方 SHA-256 |
-| **Windows 11/10** (x64 EXE) | `uml-view_0.2.0_windows_x64-setup.exe` | **未簽章（含繁中／英文／日文語言選擇器）** — 同樣請點「**其他資訊 → 仍要執行**」。 | 比對下方 SHA-256 |
-| **Linux** (amd64) | `uml-view_0.2.0_amd64.deb`<br>`uml-view_0.2.0_amd64.AppImage` | Linux 打包共支援 **3 種格式**（`.deb` / `.rpm` / `.AppImage`；v0.2.0 先提供 `.deb` 與 `.AppImage`）。無 apt 套件庫簽章。`.deb` 可用 `sudo apt install ./uml-view_0.2.0_amd64.deb`（需系統 `libwebkit2gtk-4.1`）；`.AppImage` 請先 `chmod +x` 後執行。 | `sha256sum` 比對 |
-| **Android** (arm64) | `uml-view_0.2.0_android_arm64.apk` | **非 Google Play 下載（`tw.mit.umlview`，正式金鑰簽章）** — 安裝時需允許系統「安裝未知來源應用程式」。 | 比對下方 SHA-256 |
-| **iOS** | — | **v0.2.0 暫不提供公開 IPA**（待 TestFlight / App Store 上架）。 | — |
+| **macOS** (Apple Silicon) | `uml-view_0.2.5_macos_aarch64.dmg` | **Developer ID 已簽章並通過 Apple 公證（Notarized）**，下載後可直接開啟拖入 `Applications`。 | 比對下方 SHA-256 |
+| **Windows 11/10** (x64) | `uml-view_0.2.5_windows_x64_zh-TW.msi`<br>`uml-view_0.2.5_windows_x64_en-US.msi`<br>`uml-view_0.2.5_windows_x64_ja-JP.msi` | **未簽章** — 瀏覽器下載執行時會顯示 SmartScreen「未知的發行者」，請點「**其他資訊 → 仍要執行**」。 | 比對下方 SHA-256 |
+| **Windows 11/10** (x64 EXE) | `uml-view_0.2.5_windows_x64-setup.exe` | **未簽章（含繁中／英文／日文語言選擇器）** — 同樣請點「**其他資訊 → 仍要執行**」。 | 比對下方 SHA-256 |
+| **Linux** (amd64 / x86_64) | `uml-view_0.2.5_amd64.deb`<br>`uml-view_0.2.5_x86_64.rpm`<br>`uml-view_0.2.5_amd64.AppImage` | Linux 打包共支援 **3 種格式**（`.deb` / `.rpm` / `.AppImage`）。`.deb` 適用 Ubuntu/Debian（`sudo apt install ./uml-view_0.2.5_amd64.deb`）；`.rpm` 適用 Fedora/RHEL；`.AppImage` 請先 `chmod +x` 後執行。 | `sha256sum` 比對 |
+| **Android** (arm64) | `uml-view_0.2.5_android_arm64.apk` | **非 Google Play 下載（`tw.mit.umlview`，正式金鑰簽章）** — 安裝時需允許系統「安裝未知來源應用程式」。 | 比對下方 SHA-256 |
+| **iOS** | — | **v0.2.5 暫不提供公開 IPA**（待 TestFlight / App Store 上架）。 | — |
 
 ### SHA256SUMS.txt
 
-下載頁亦隨附 [SHA256SUMS.txt](https://github.com/StrongerShen/MIT-UML-Markdown-Viewer/releases/download/v0.2.0/SHA256SUMS.txt)：
+下載頁亦隨附 [SHA256SUMS.txt](https://github.com/StrongerShen/MIT-UML-Markdown-Viewer/releases/download/v0.2.5/SHA256SUMS.txt)：
 
 ```text
-366974c6dc6f51108849b62d41029aba9401f458463c13b22dbc179b1536dad9  uml-view_0.2.0_amd64.AppImage
-1cdd339163d4f7514e490c6fe3994acf514cc9c366ea1a78252fca972cf2f1f4  uml-view_0.2.0_amd64.deb
-b4ebd77f69fed1c04ec047b766501ca655cd80d6fe0137811dfb24de8652cbd3  uml-view_0.2.0_android_arm64.apk
-0d78f60650551f0a51362c2770767747444b3fccaa546d5fe6e127c1a130a1eb  uml-view_0.2.0_macos_aarch64.dmg
-fba81b57041f3f3a73cdab7c2bcb56505ec769c3b3ae414c3163771cd272f14d  uml-view_0.2.0_windows_x64_en-US.msi
-6794dbf02c37645743bcbc83c8d24a2043b83759a5d802517b9948c0bb162f9d  uml-view_0.2.0_windows_x64_ja-JP.msi
-fca7c0b86f43ffd08ec9dd6a343f00cfc7f259e92492c5fd7cad30ece303935b  uml-view_0.2.0_windows_x64-setup.exe
-1a3da4f2bdcf598c6002c1690f607b6361beda72d15cd090dacedc64f0d89be2  uml-view_0.2.0_windows_x64_zh-TW.msi
+6aaed03ccdc0de3f19e79351664968b9cb2cbe6cc4a19c1cef6650c6a344b423  uml-view_0.2.5_amd64.AppImage
+579537ed2d4f2a6e86bd899a0181bb74a7d4b29511d663254a04f0fdc95a2cfc  uml-view_0.2.5_amd64.deb
+d497643347abf6fcbfdaa589a613519be95dbd5b7dcac81437a99c4da7911e5a  uml-view_0.2.5_android_arm64.apk
+6a1353d90efea9d72d690d2c54ba77c79584f41149975a550c93f9ca7e9b8800  uml-view_0.2.5_macos_aarch64.dmg
+2c6e3b6bb2ce49dbbbf5492cfaa2037aeebd5ba8bfb8eb5258dc196cd228935f  uml-view_0.2.5_windows_x64_en-US.msi
+e2e51633ed5e77201fc1392cf368e509ee71dbc88d35dc0b55875476629dd751  uml-view_0.2.5_windows_x64_ja-JP.msi
+2fcf0ea98faed1533adcbd980c7ad5d0d34fcc426489604b98ebe265226ce5e0  uml-view_0.2.5_windows_x64-setup.exe
+a3ee1e5fd06bafdbe1a3b82609a9c8845000e6af3b9b7d330838ac68f8b499e3  uml-view_0.2.5_windows_x64_zh-TW.msi
+992bdface56f688f8bc333a73ae42bfdcd82b2e82d57c39b6c5041b20271b075  uml-view_0.2.5_x86_64.rpm
 ```
 
 ---
