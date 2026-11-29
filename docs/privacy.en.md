@@ -31,7 +31,7 @@ The MIT UML Markdown Viewer application places high value on user privacy, colle
 
 ## Controller/Contact Information
 
-- **Controller**: MobileIT Technology Co., Ltd.
+- **Controller**: MIT 台灣智造 AI 代工，Made In Taiwan + Make Innovation Tech.
 - **Website**: https://mit.com.tw/
 
 For any questions or concerns regarding this privacy statement, please contact us via https://mit.com.tw/.
