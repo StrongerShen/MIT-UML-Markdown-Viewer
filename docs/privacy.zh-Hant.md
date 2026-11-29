@@ -31,7 +31,7 @@
 
 ## 聯絡/控制者資訊
 
-- **控制者**：MobileIT Technology Co., Ltd.
+- **控制者**：MIT 台灣智造 AI 代工，Made In Taiwan + Make Innovation Tech.
 - **網址**：https://mit.com.tw/
 
 對於本隱私權聲明有任何疑問或問題，歡迎透過 https://mit.com.tw/ 聯絡我們。
