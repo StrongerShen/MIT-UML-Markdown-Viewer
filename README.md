@@ -18,7 +18,7 @@
 | **macOS** (Apple Silicon) | `uml-view_0.2.0_macos_aarch64.dmg` | **Developer ID 已簽章並通過 Apple 公證（Notarized）**，下載後可直接開啟拖入 `Applications`。 | 比對下方 SHA-256 |
 | **Windows 11/10** (x64) | `uml-view_0.2.0_windows_x64_zh-TW.msi`<br>`uml-view_0.2.0_windows_x64_en-US.msi`<br>`uml-view_0.2.0_windows_x64_ja-JP.msi` | **未簽章** — 瀏覽器下載執行時會顯示 SmartScreen「未知的發行者」，請點「**其他資訊 → 仍要執行**」。 | 比對下方 SHA-256 |
 | **Windows 11/10** (x64 EXE) | `uml-view_0.2.0_windows_x64-setup.exe` | **未簽章（含繁中／英文／日文語言選擇器）** — 同樣請點「**其他資訊 → 仍要執行**」。 | 比對下方 SHA-256 |
-| **Ubuntu Linux** (amd64) | `uml-view_0.2.0_amd64.deb`<br>`uml-view_0.2.0_amd64.AppImage` | 無 apt 套件庫簽章。`.deb` 可用 `sudo apt install ./uml-view_0.2.0_amd64.deb`（需系統 `libwebkit2gtk-4.1`）；`.AppImage` 請先 `chmod +x` 後執行。 | `sha256sum` 比對 |
+| **Linux** (amd64) | `uml-view_0.2.0_amd64.deb`<br>`uml-view_0.2.0_amd64.AppImage` | Linux 打包共支援 **3 種格式**（`.deb` / `.rpm` / `.AppImage`；v0.2.0 先提供 `.deb` 與 `.AppImage`）。無 apt 套件庫簽章。`.deb` 可用 `sudo apt install ./uml-view_0.2.0_amd64.deb`（需系統 `libwebkit2gtk-4.1`）；`.AppImage` 請先 `chmod +x` 後執行。 | `sha256sum` 比對 |
 | **Android** (arm64) | `uml-view_0.2.0_android_arm64.apk` | **非 Google Play 下載（`tw.mit.umlview`，正式金鑰簽章）** — 安裝時需允許系統「安裝未知來源應用程式」。 | 比對下方 SHA-256 |
 | **iOS** | — | **v0.2.0 暫不提供公開 IPA**（待 TestFlight / App Store 上架）。 | — |
 
